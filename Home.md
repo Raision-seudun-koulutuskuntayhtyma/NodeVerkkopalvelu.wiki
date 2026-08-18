@@ -15,4 +15,4 @@ Tehdään Githubiin repositorio ja kloonataan se paikalliselle koneelle. Alustet
 * `public`-kansio CSS, selainpään javascript sekä kuvat ja kuvakkeet tänne omiin alikansioihinsa
 * `views`-kansio sivuja ja sivupohjia varten, akikansioiksi `layouts` ja `partials`.
 
-https://github.com/Raision-seudun-koulutuskuntayhtyma/NodeVerkkopalvelu/blob/main/docs/Pictures/Structure.png
+![Projektin hakemistorakenne](https://github.com/Raision-seudun-koulutuskuntayhtyma/NodeVerkkopalvelu/blob/main/docs/Pictures/Structure.png)
