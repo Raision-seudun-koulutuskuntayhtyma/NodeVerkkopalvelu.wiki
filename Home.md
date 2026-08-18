@@ -7,3 +7,12 @@ Työkalujen asennus tapahtuu **Powershell**-skriptin avulla. Jos koneessa ei ole
 ```powershell
 Set-ExecutionPolicy -ExecutionPolicy RemoteSigned
 ```
+
+## Projketin luominen
+Tehdään Githubiin repositorio ja kloonataan se paikalliselle koneelle. Alustetaan projekti antamalla komento `npm init` ja vastataan sen esittämiin kysymyksiin. Tallennetaan tiedosto, jonka nimeksi tulee automaattisesti `package.json`. Lisätään web-palvelimen vaatimat kirjastot `npm install express` ja `npm install express-handlebars`. Tämän jälkeen voidaan luoda projektin hakemistorakenne:
+
+* `app.js` varsinainen palvelinohjelma
+* `public`-kansio CSS, selainpään javascript sekä kuvat ja kuvakkeet tänne omiin alikansioihinsa
+* `views`-kansio sivuja ja sivupohjia varten, akikansioiksi `layouts` ja `partials`.
+
+https://github.com/Raision-seudun-koulutuskuntayhtyma/NodeVerkkopalvelu/blob/main/docs/Pictures/Structure.png
