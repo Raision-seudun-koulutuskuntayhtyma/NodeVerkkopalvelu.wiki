@@ -16,3 +16,5 @@ Tehdään Githubiin repositorio ja kloonataan se paikalliselle koneelle. Alustet
 * `views`-kansio sivuja ja sivupohjia varten, akikansioiksi `layouts` ja `partials`.
 
 ![Projektin hakemistorakenne](https://github.com/Raision-seudun-koulutuskuntayhtyma/NodeVerkkopalvelu/blob/main/docs/Pictures/Structure.png)
+
+_Express-sovelluksen hakemistorakenne. Javascript kansio on nimetty väärin. Nimen pitäisi olla js, eikä jss._
