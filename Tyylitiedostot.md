@@ -10,4 +10,6 @@ Groteskeista eli sanserifoista (sans serif) puuttuvat levikkeet kirjainten viivo
 
 Fraktuurat eli goottilaiset kirjaimet olivat yleisiä kirjoissa 1800-luvun loppuun asti. Käytetään nykyisin logoissa ja harvoin otsikoissa
 
-Kaunokirjaimet eli skriptit muistuttavat kaunokirjoitusta ja niistä käytetään myös nimitystä korukirjaimet. Käytetään logoissa ja tehosteteksteissä
+Kaunokirjaimet eli skriptit muistuttavat kaunokirjoitusta ja niistä käytetään myös nimitystä korukirjaimet. Käytetään logoissa ja tehosteteksteissä.
+
+<img width="1024" height="768" alt="Fontit" src="https://github.com/user-attachments/assets/64019558-2660-4677-b386-ce0773af17db" />
