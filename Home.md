@@ -18,3 +18,12 @@ Tehdään Githubiin repositorio ja kloonataan se paikalliselle koneelle. Alustet
 ![Projektin hakemistorakenne](https://github.com/Raision-seudun-koulutuskuntayhtyma/NodeVerkkopalvelu/blob/main/docs/Pictures/Structure.png)
 
 _Express-sovelluksen hakemistorakenne. Javascript-kansio on nimetty väärin. Nimen pitäisi olla js, eikä jss._
+
+## Sovelluksen ajaminen
+Sovelluksen voi käynnistää Visual Studio Code:n komentokehotteesta (terminaalista) komennolla `node app`. Sovelluskehityksen aikana muutoksia tehdään paljon, jolloin kannattaa automatisoida palvelimen uudelleenkäynnistys. Sen voi tehdä asentamalla **nodemon**-sovelluksen. Se tapahtuu komennolla:
+
+```shell
+npm install -g nodemon
+```
+Asennuksen jälkeen sovellus käynnistetään komennolla `nodemon app`. Jos koodia muutetaan ja se tallennetaan, palvelin käynnistyy uudelleen automaattisesti.
+
